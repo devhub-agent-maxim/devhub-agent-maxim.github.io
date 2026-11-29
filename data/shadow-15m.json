@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:37:41.761293+00:00",
+ "generated_at": "2026-11-29T14:52:42.081994+00:00",
  "source_log": "/opt/fleet/hl-behavior/shadow15m/paper_trades_15m.db",
  "bot": {
   "id": "shadow-15m",
@@ -9,8 +9,8 @@
   "branch": "jl/shadow15m",
   "status": "promoted"
  },
- "bot_last_event": "2026-11-29T14:33:33.517030+00:00",
- "reconciled_count": 0,
+ "bot_last_event": "2026-11-29T14:48:19.585472+00:00",
+ "reconciled_count": 1,
  "config": {
   "portfolio_start_usd": 4000.0,
   "notional_per_trade_usd": 600.0,
@@ -24,25 +24,25 @@
   "direction": "short"
  },
  "summary": {
-  "total": 6160,
-  "taken": 959,
+  "total": 6162,
+  "taken": 960,
   "no_capacity": 1630,
-  "skip": 3571,
+  "skip": 3572,
   "open_positions": 3,
-  "closed_taken": 956,
+  "closed_taken": 957,
   "wins": 406,
-  "losses": 364,
+  "losses": 365,
   "timeouts": 186,
   "wr": 52.7,
   "avg_pnl_pct": 0.71,
-  "cum_pnl_pct": 679.43,
+  "cum_pnl_pct": 676.19,
   "best_pnl_pct": 5.0,
   "worst_pnl_pct": -5.0,
   "portfolio": {
    "start_usd": 4000.0,
-   "value_usd": 8076.56,
-   "return_pct": 101.91,
-   "realized_usd": 4076.56,
+   "value_usd": 8057.12,
+   "return_pct": 101.43,
+   "realized_usd": 4057.12,
    "open_slots": 3,
    "max_slots": 4,
    "deployed_usd": 1800.0
@@ -65,7 +65,7 @@
    "would_be_usd": 4734.8
   },
   "skip_stats": {
-   "count": 3571,
+   "count": 3572,
    "closed": 3555,
    "wins": 1412,
    "losses": 1540,
@@ -76,9 +76,9 @@
   "fees": {
    "pct_roundtrip": 0.1,
    "net_avg_pnl_pct": 0.61,
-   "net_realized_usd": 3502.96,
-   "net_value_usd": 7502.96,
-   "net_return_pct": 87.57
+   "net_realized_usd": 3482.92,
+   "net_value_usd": 7482.92,
+   "net_return_pct": 87.07
   },
   "wick": {
    "n": 0,
@@ -267,6 +267,7 @@
    "low_volume(1.80x)": 10,
    "low_volume(0.09x)": 10,
    "low_volume(1.97x)": 10,
+   "low_volume(1.55x)": 9,
    "low_volume(0.07x)": 9,
    "low_volume(1.74x)": 9,
    "low_volume(1.76x)": 9,
@@ -275,7 +276,6 @@
    "low_volume(0.08x)": 9,
    "low_volume(1.86x)": 9,
    "low_volume(1.82x)": 8,
-   "low_volume(1.55x)": 8,
    "low_volume(0.03x)": 7,
    "low_volume(0.06x)": 7,
    "low_volume(1.88x)": 7,
@@ -294,8 +294,8 @@
   "by_regime": {
    "neutral": {
     "taken": {
-     "n": 637,
-     "avg": 0.57
+     "n": 638,
+     "avg": 0.56
     },
     "ghost": {
      "n": 2853,
@@ -343,9 +343,57 @@
     }
    }
   },
-  "last_event_ts": "2026-11-29T14:33:33.517030+00:00"
+  "last_event_ts": "2026-11-29T14:48:19.585472+00:00"
  },
  "trades": [
+  {
+   "id": 6162,
+   "coin": "CASHCAT",
+   "detected_at": "2026-11-29T14:48:19.585472+00:00",
+   "pump_pct": 9.93,
+   "rel_vol": 3.0319312635513134,
+   "btc_regime": "neutral",
+   "funding_annual": null,
+   "skipped": 0,
+   "skip_reason": null,
+   "category": "taken",
+   "is_ghost": false,
+   "entry_price": 0.046686,
+   "sl_price": 0.0490203,
+   "tp_price": 0.044351699999999994,
+   "status": "open",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 5.0,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
+  {
+   "id": 6161,
+   "coin": "LIT",
+   "detected_at": "2026-11-29T14:48:08.934144+00:00",
+   "pump_pct": 5.41,
+   "rel_vol": 1.5503460390835393,
+   "btc_regime": "neutral",
+   "funding_annual": null,
+   "skipped": 1,
+   "skip_reason": "low_volume(1.55x)",
+   "category": "skip",
+   "is_ghost": true,
+   "entry_price": 2.7665,
+   "sl_price": 2.856705,
+   "tp_price": 2.628175,
+   "status": "skipped",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 3.26,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
   {
    "id": 6160,
    "coin": "CHIP",
@@ -769,14 +817,16 @@
    "entry_price": 0.086,
    "sl_price": 0.088786,
    "tp_price": 0.0817,
-   "status": "open",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "sl_hit",
+   "close_price": 0.088786,
+   "pnl_pct": -3.24,
+   "closed_at": "2026-11-29T14:44:59.999000+00:00",
    "sl_pct": 3.24,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -19.44,
+   "hold_hours": 1.45,
+   "reconciled": true
   },
   {
    "id": 6142,
