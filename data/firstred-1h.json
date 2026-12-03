@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:52:44.000886+00:00",
+ "generated_at": "2026-12-03T06:07:42.678055+00:00",
  "source_log": "/opt/fleet/hl-firstred/data/shadow_1h_firstred.db",
  "bot": {
   "id": "firstred-1h",
@@ -9,8 +9,8 @@
   "branch": "ethan/first-red-shadow",
   "status": "forward-testing"
  },
- "bot_last_event": "2026-12-03T05:50:29.549717+00:00",
- "reconciled_count": 0,
+ "bot_last_event": "2026-12-03T06:00:29.401189+00:00",
+ "reconciled_count": 1,
  "config": {
   "portfolio_start_usd": 4000.0,
   "notional_per_trade_usd": 600.0,
@@ -24,28 +24,28 @@
   "direction": "short"
  },
  "summary": {
-  "total": 3572,
-  "taken": 1410,
-  "no_capacity": 2152,
+  "total": 3574,
+  "taken": 1411,
+  "no_capacity": 2153,
   "skip": 10,
-  "open_positions": 5,
-  "closed_taken": 1399,
-  "wins": 524,
+  "open_positions": 3,
+  "closed_taken": 1402,
+  "wins": 527,
   "losses": 552,
   "timeouts": 323,
-  "wr": 48.7,
-  "avg_pnl_pct": 0.09,
-  "cum_pnl_pct": 130.46,
+  "wr": 48.8,
+  "avg_pnl_pct": 0.1,
+  "cum_pnl_pct": 145.46,
   "best_pnl_pct": 5.0,
   "worst_pnl_pct": -5.0,
   "portfolio": {
    "start_usd": 4000.0,
-   "value_usd": 4782.77,
-   "return_pct": 19.57,
-   "realized_usd": 782.77,
-   "open_slots": 5,
+   "value_usd": 4872.77,
+   "return_pct": 21.82,
+   "realized_usd": 872.77,
+   "open_slots": 3,
    "max_slots": 4,
-   "deployed_usd": 3000.0
+   "deployed_usd": 1800.0
   },
   "ghost": {
    "closed": 2138,
@@ -56,7 +56,7 @@
    "would_be_usd": -198.19
   },
   "no_capacity_stats": {
-   "count": 2152,
+   "count": 2153,
    "closed": 2138,
    "wins": 787,
    "losses": 879,
@@ -75,10 +75,10 @@
   },
   "fees": {
    "pct_roundtrip": 0.1,
-   "net_avg_pnl_pct": -0.01,
-   "net_realized_usd": -56.63,
-   "net_value_usd": 3943.37,
-   "net_return_pct": -1.42
+   "net_avg_pnl_pct": 0.0,
+   "net_realized_usd": 31.57,
+   "net_value_usd": 4031.57,
+   "net_return_pct": 0.79
   },
   "wick": {
    "n": 0,
@@ -87,15 +87,15 @@
    "avg_pnl_pct": null
   },
   "skip_breakdown": {
-   "no_capacity": 2152,
+   "no_capacity": 2153,
    "stale_entry": 10
   },
   "excluded_count": 28,
   "by_regime": {
    "unknown": {
     "taken": {
-     "n": 1399,
-     "avg": 0.09
+     "n": 1402,
+     "avg": 0.1
     },
     "ghost": {
      "n": 2138,
@@ -103,9 +103,57 @@
     }
    }
   },
-  "last_event_ts": "2026-12-03T05:50:29.549717+00:00"
+  "last_event_ts": "2026-12-03T06:09:59.999000+00:00"
  },
  "trades": [
+  {
+   "id": 3574,
+   "coin": "FOGO",
+   "detected_at": "2026-12-03T06:00:26.715964+00:00",
+   "pump_pct": 6.55,
+   "rel_vol": 2.01,
+   "btc_regime": null,
+   "funding_annual": null,
+   "skipped": 1,
+   "skip_reason": "no_capacity",
+   "category": "no_capacity",
+   "is_ghost": true,
+   "entry_price": 0.001556,
+   "sl_price": 0.0016338000000000001,
+   "tp_price": 0.0014782,
+   "status": "skipped",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 5.0,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
+  {
+   "id": 3573,
+   "coin": "NEAR",
+   "detected_at": "2026-12-03T06:00:26.242076+00:00",
+   "pump_pct": 5.11,
+   "rel_vol": 2.27,
+   "btc_regime": null,
+   "funding_annual": null,
+   "skipped": 0,
+   "skip_reason": null,
+   "category": "taken",
+   "is_ghost": false,
+   "entry_price": 3.0748,
+   "sl_price": 3.22854,
+   "tp_price": 2.92106,
+   "status": "open",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 5.0,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
   {
    "id": 3572,
    "coin": "CASHCAT",
@@ -243,14 +291,15 @@
    "entry_price": 3.2542,
    "sl_price": 3.41691,
    "tp_price": 3.09149,
-   "status": "open",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "tp_hit",
+   "close_price": 3.09149,
+   "pnl_pct": 5.000000000000004,
+   "closed_at": "2026-12-03T06:00:29.401189+00:00",
    "sl_pct": 5.0,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": 30.0,
+   "hold_hours": 8.0
   },
   {
    "id": 3566,
@@ -317,14 +366,16 @@
    "entry_price": 0.1069,
    "sl_price": 0.112245,
    "tp_price": 0.10155499999999999,
-   "status": "open",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "tp_hit",
+   "close_price": 0.10155499999999999,
+   "pnl_pct": 5.0,
+   "closed_at": "2026-12-03T06:09:59.999000+00:00",
    "sl_pct": 5.0,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": 30.0,
+   "hold_hours": 14.16,
+   "reconciled": true
   },
   {
    "id": 3563,
@@ -391,14 +442,15 @@
    "entry_price": 0.05003,
    "sl_price": 0.0525315,
    "tp_price": 0.047528499999999994,
-   "status": "open",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "tp_hit",
+   "close_price": 0.047528499999999994,
+   "pnl_pct": 5.000000000000008,
+   "closed_at": "2026-12-03T06:00:28.075806+00:00",
    "sl_pct": 5.0,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": 30.0,
+   "hold_hours": 17.0
   },
   {
    "id": 3560,
