@@ -1,8 +1,8 @@
 {
   "project": "hl_pump_short",
   "objective": "Maximise win-rate % and EV per trade for the HL pump-short family, net of fees and measured slippage, without increasing max drawdown.",
-  "generated_at": "2026-12-04T11:10:37Z",
-  "heartbeat": "2026-12-04T11:10:37Z",
+  "generated_at": "2026-12-04T11:13:19Z",
+  "heartbeat": "2026-12-04T11:13:19Z",
   "tick_seconds": 60,
   "agent": {
     "ok": false,
@@ -11,16 +11,17 @@
     "since": "2026-08-01T18:05:05Z"
   },
   "activity": {
-    "at": "2026-12-04T11:10:21Z",
-    "did": [],
+    "at": "2026-12-04T11:12:20Z",
+    "did": [
+      "arena: +71 detections across 6 arm(s)"
+    ],
     "idle_because": [
-      "no new detections since last tick",
       "outside the 02:00-09:00 agent window (local 19:00) \u2014 proposal and critique are paused; the deterministic core keeps running",
       "7 slot(s) free, no vetted variant queued",
       "validation not owed \u2014 9 more holdout trades (~1d at current arrival)"
     ],
     "faults": [
-      "CHECK FAILED \u00b7 Every arm scored on identical events: arms missing events: {'tp-7pct': '5634/16512', 'entry-8pct': '9601/16512', 'sl-5pct': '5306/16512', 'vol-4x': '8144/16512', 'hold-48h': '7343/16512', 'vol-1x': '8144/16512'} \u00b7 still open, excluded from every comparison: {'control': 25, 'entry-8pct': 9, 'hold-12h': 1, 'hold-48h': 3, 'hold-6h': 1, 'placebo': 25, 'sl-5pct': 7, 'tp-7pct': 4, 'tp-8pct': 55, 'vol-1x': 45, 'vol-4x': 24}"
+      "CHECK FAILED \u00b7 Every arm scored on identical events: arms missing events: {'tp-7pct': '5634/16514', 'entry-8pct': '9601/16514', 'sl-5pct': '5306/16514', 'vol-4x': '8144/16514', 'hold-48h': '7343/16514', 'vol-1x': '8144/16514'} \u00b7 still open, excluded from every comparison: {'control': 25, 'entry-8pct': 9, 'hold-12h': 1, 'hold-48h': 3, 'hold-6h': 1, 'placebo': 25, 'sl-5pct': 7, 'tp-7pct': 4, 'tp-8pct': 54, 'vol-1x': 45, 'vol-4x': 24}"
     ],
     "checks": {
       "passed": 13,
@@ -493,8 +494,8 @@
     "lifetime_tests": 11,
     "corrected_alpha": 0.004545454545454546,
     "planned_n": 600,
-    "discordant_rate": 0.0761,
-    "discordant_rate_source": "measured over 26560 shared trades",
+    "discordant_rate": 0.0762,
+    "discordant_rate_source": "measured over 26561 shared trades",
     "min_detectable_pp": 4.11,
     "smallest_detectable_delta_pp": 4.11,
     "note": "at the planned n=600 and the corrected bar, the smallest win-rate difference this loop could detect is 4.1pp. Anything smaller is invisible here no matter how long it runs."
@@ -525,7 +526,7 @@
       },
       "wr": 54.704652378463145,
       "ev": 0.1772,
-      "declined": 7921,
+      "declined": 7923,
       "total_pnl": 677.99,
       "wr_delta_pp": 4.21,
       "p": 1.669320859935867e-10,
@@ -562,7 +563,7 @@
       },
       "wr": 53.21484579194981,
       "ev": 0.162,
-      "declined": 7921,
+      "declined": 7923,
       "total_pnl": 619.85,
       "wr_delta_pp": 2.6,
       "p": 3.869811030923945e-07,
@@ -584,29 +585,29 @@
       "changed": {
         "tp_pct": 8.0
       },
-      "n": 3772,
-      "need": 280,
+      "n": 3773,
+      "need": 279,
       "target": {
-        "planned": 280,
-        "required": 280,
-        "effect_pp": 4.841,
-        "discordant_rate": 0.0484,
-        "screen_n": 5309,
+        "planned": 279,
+        "required": 279,
+        "effect_pp": 4.859,
+        "discordant_rate": 0.0486,
+        "screen_n": 5310,
         "reachable": 1333,
         "underpowered": false,
         "sized": true,
-        "why": "screen effect 4.84pp at a 4.8% discordant rate needs n=280 at alpha=0.00455"
+        "why": "screen effect 4.86pp at a 4.9% discordant rate needs n=279 at alpha=0.00455"
       },
-      "wr": 45.14846235418876,
-      "ev": 0.113,
-      "declined": 7921,
-      "total_pnl": 426.3,
-      "wr_delta_pp": -4.88,
-      "p": 8.156630584998156e-56,
-      "screen_n": 5309,
-      "screen_wr": 45.14974571482389,
-      "screen_ev": 0.0899,
-      "screen_wr_delta_pp": -4.84,
+      "wr": 45.13649615690432,
+      "ev": 0.1118,
+      "declined": 7923,
+      "total_pnl": 421.81,
+      "wr_delta_pp": -4.9,
+      "p": 4.078315292499078e-56,
+      "screen_n": 5310,
+      "screen_wr": 45.14124293785311,
+      "screen_ev": 0.089,
+      "screen_wr_delta_pp": -4.86,
       "verdict": "SURVIVES",
       "why": "beats control at the corrected bar: p=0.00098 < 0.00714 on n=315 live-tape trades. WR -3.49pp, EV +0.012%/trade (+0.012% after slippage). Attribution clean across 10 coins.",
       "created_by": "deterministic"
@@ -624,7 +625,7 @@
       "target": null,
       "wr": 50.42083114150447,
       "ev": 0.1007,
-      "declined": 7921,
+      "declined": 7923,
       "total_pnl": 382.9,
       "wr_delta_pp": 0.0,
       "p": null,
@@ -661,7 +662,7 @@
       },
       "wr": 53.93053016453382,
       "ev": 0.0367,
-      "declined": 11201,
+      "declined": 11203,
       "total_pnl": 20.06,
       "wr_delta_pp": 0.0,
       "p": 1.0,
@@ -698,7 +699,7 @@
       },
       "wr": 50.42083114150447,
       "ev": 0.1007,
-      "declined": 7921,
+      "declined": 7923,
       "total_pnl": 382.9,
       "wr_delta_pp": 0.0,
       "p": 1.0,
@@ -1231,7 +1232,7 @@
     }
   ],
   "checks": {
-    "at": "2026-12-04T11:10:37Z",
+    "at": "2026-12-04T11:13:19Z",
     "passed": 13,
     "total": 14,
     "critical_failures": [
@@ -1242,7 +1243,7 @@
         "key": "data_fresh",
         "title": "Market data is arriving",
         "ok": true,
-        "detail": "790104 candles, 179 coins, 188.7d span; last sync 2026-12-04T11:07:00Z (0.1h ago)",
+        "detail": "790173 candles, 179 coins, 188.7d span; last sync 2026-12-04T11:13:00Z (0.0h ago)",
         "critical": true
       },
       {
@@ -1277,7 +1278,7 @@
         "key": "paired_population",
         "title": "Every arm scored on identical events",
         "ok": false,
-        "detail": "arms missing events: {'tp-7pct': '5634/16512', 'entry-8pct': '9601/16512', 'sl-5pct': '5306/16512', 'vol-4x': '8144/16512', 'hold-48h': '7343/16512', 'vol-1x': '8144/16512'} \u00b7 still open, excluded from every comparison: {'control': 25, 'entry-8pct': 9, 'hold-12h': 1, 'hold-48h': 3, 'hold-6h': 1, 'placebo': 25, 'sl-5pct': 7, 'tp-7pct': 4, 'tp-8pct': 55, 'vol-1x': 45, 'vol-4x': 24}",
+        "detail": "arms missing events: {'tp-7pct': '5634/16514', 'entry-8pct': '9601/16514', 'sl-5pct': '5306/16514', 'vol-4x': '8144/16514', 'hold-48h': '7343/16514', 'vol-1x': '8144/16514'} \u00b7 still open, excluded from every comparison: {'control': 25, 'entry-8pct': 9, 'hold-12h': 1, 'hold-48h': 3, 'hold-6h': 1, 'placebo': 25, 'sl-5pct': 7, 'tp-7pct': 4, 'tp-8pct': 54, 'vol-1x': 45, 'vol-4x': 24}",
         "critical": true
       },
       {
@@ -1298,7 +1299,7 @@
         "key": "no_open_trades_scored",
         "title": "Unresolved trades are excluded from every stat",
         "ok": true,
-        "detail": "199 trades still open; 0 of them leaked into a scored table",
+        "detail": "198 trades still open; 0 of them leaked into a scored table",
         "critical": true
       },
       {
@@ -1319,7 +1320,7 @@
         "key": "dashboard_fresh",
         "title": "Dashboard heartbeat is current",
         "ok": true,
-        "detail": "status.json written 113s ago",
+        "detail": "status.json written 151s ago",
         "critical": false
       },
       {
@@ -1342,17 +1343,17 @@
     "audit": null
   },
   "data": {
-    "candles": 790104,
+    "candles": 790173,
     "coins": 179,
     "from_ms": 1780074000000,
     "to_ms": 1796378400000,
     "days": 188.7,
     "events_by_tier": {
       "backfill": 4764,
-      "live": 11748
+      "live": 11750
     },
-    "open_trades": 199,
-    "last_sync": "2026-12-04T11:07:00Z",
+    "open_trades": 198,
+    "last_sync": "2026-12-04T11:13:00Z",
     "arrival_per_day": 28.37,
     "arrival_per_day_live": 29.63
   },
@@ -1369,6 +1370,19 @@
       "win": 1,
       "pnl_pct": 3.4313,
       "reason": "timeout"
+    },
+    {
+      "arm": "tp-8pct",
+      "coin": "INIT",
+      "ts": 1796335200000,
+      "tier": "live",
+      "pump_pct": 11.719,
+      "rel_volume": 2.7154450344167143,
+      "taken": 1,
+      "skip_reason": null,
+      "win": 0,
+      "pnl_pct": -4.4934,
+      "reason": "sl_hit"
     },
     {
       "arm": "control",
@@ -1728,19 +1742,6 @@
       "tier": "live",
       "pump_pct": 5.579,
       "rel_volume": 3.454484492182945,
-      "taken": 1,
-      "skip_reason": null,
-      "win": 1,
-      "pnl_pct": 5.0,
-      "reason": "tp_hit"
-    },
-    {
-      "arm": "placebo",
-      "coin": "SUPER",
-      "ts": 1796306400000,
-      "tier": "live",
-      "pump_pct": 5.834,
-      "rel_volume": 2.2509745053432657,
       "taken": 1,
       "skip_reason": null,
       "win": 1,
