@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:22:40.599545+00:00",
+ "generated_at": "2026-12-06T03:37:41.068551+00:00",
  "source_log": "/opt/fleet/hl-behavior/shadow15m/paper_trades_15m.db",
  "bot": {
   "id": "shadow-15m",
@@ -9,7 +9,7 @@
   "branch": "jl/shadow15m",
   "status": "promoted"
  },
- "bot_last_event": "2026-12-06T03:21:34.323851+00:00",
+ "bot_last_event": "2026-12-06T03:33:04.350817+00:00",
  "reconciled_count": 0,
  "config": {
   "portfolio_start_usd": 4000.0,
@@ -24,11 +24,11 @@
   "direction": "short"
  },
  "summary": {
-  "total": 6913,
-  "taken": 1009,
+  "total": 6915,
+  "taken": 1010,
   "no_capacity": 1713,
-  "skip": 4191,
-  "open_positions": 0,
+  "skip": 4192,
+  "open_positions": 1,
   "closed_taken": 1009,
   "wins": 434,
   "losses": 383,
@@ -43,17 +43,17 @@
    "value_usd": 8411.75,
    "return_pct": 110.29,
    "realized_usd": 4411.75,
-   "open_slots": 0,
+   "open_slots": 1,
    "max_slots": 4,
-   "deployed_usd": 0.0
+   "deployed_usd": 600.0
   },
   "ghost": {
-   "closed": 5812,
+   "closed": 5815,
    "wins": 2433,
-   "losses": 2414,
+   "losses": 2417,
    "wr": 50.2,
    "avg_pnl_pct": 0.62,
-   "would_be_usd": 21591.98
+   "would_be_usd": 21531.76
   },
   "no_capacity_stats": {
    "count": 1713,
@@ -65,13 +65,13 @@
    "would_be_usd": 5610.93
   },
   "skip_stats": {
-   "count": 4191,
-   "closed": 4099,
+   "count": 4192,
+   "closed": 4102,
    "wins": 1733,
-   "losses": 1717,
+   "losses": 1720,
    "wr": 50.2,
    "avg_pnl_pct": 0.65,
-   "would_be_usd": 15981.05
+   "would_be_usd": 15920.83
   },
   "fees": {
    "pct_roundtrip": 0.1,
@@ -225,6 +225,7 @@
    "low_volume(1.28x)": 17,
    "low_volume(1.60x)": 17,
    "low_volume(1.53x)": 17,
+   "low_volume(1.44x)": 16,
    "low_volume(1.34x)": 16,
    "low_volume(1.47x)": 16,
    "low_volume(1.96x)": 16,
@@ -237,7 +238,6 @@
    "low_volume(1.07x)": 15,
    "low_volume(1.69x)": 15,
    "low_volume(1.67x)": 15,
-   "low_volume(1.44x)": 15,
    "low_volume(1.90x)": 15,
    "low_volume(1.78x)": 15,
    "low_volume(1.75x)": 15,
@@ -298,8 +298,8 @@
      "avg": 2.18
     },
     "ghost": {
-     "n": 525,
-     "avg": 2.11
+     "n": 528,
+     "avg": 2.08
     }
    },
    "weak_bear": {
@@ -343,9 +343,57 @@
     }
    }
   },
-  "last_event_ts": "2026-12-06T03:21:34.323851+00:00"
+  "last_event_ts": "2026-12-06T03:33:04.350817+00:00"
  },
  "trades": [
+  {
+   "id": 6915,
+   "coin": "XTEN",
+   "detected_at": "2026-12-06T03:33:04.350817+00:00",
+   "pump_pct": 6.13,
+   "rel_vol": 2.5278349748283273,
+   "btc_regime": "deep_bear",
+   "funding_annual": null,
+   "skipped": 0,
+   "skip_reason": null,
+   "category": "taken",
+   "is_ghost": false,
+   "entry_price": 0.104,
+   "sl_price": 0.10838690000000001,
+   "tp_price": 0.09879999999999999,
+   "status": "open",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 4.22,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
+  {
+   "id": 6914,
+   "coin": "APEX",
+   "detected_at": "2026-12-06T03:32:45.950549+00:00",
+   "pump_pct": 10.05,
+   "rel_vol": 1.4441995361298952,
+   "btc_regime": "deep_bear",
+   "funding_annual": null,
+   "skipped": 1,
+   "skip_reason": "low_volume(1.44x)",
+   "category": "skip",
+   "is_ghost": true,
+   "entry_price": 0.13202,
+   "sl_price": 0.138621,
+   "tp_price": 0.125419,
+   "status": "skipped",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 5.0,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
   {
    "id": 6913,
    "coin": "EIGEN",
@@ -2063,14 +2111,15 @@
    "entry_price": 0.019588,
    "sl_price": 0.02032499,
    "tp_price": 0.0186086,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "sl_hit",
+   "close_price": 0.02032499,
+   "pnl_pct": -3.7624566060853577,
+   "closed_at": "2026-12-06T03:28:12.343725+00:00",
    "sl_pct": 3.76,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -22.57,
+   "hold_hours": 9.45
   },
   {
    "id": 6842,
@@ -2623,14 +2672,15 @@
    "entry_price": 0.024293,
    "sl_price": 0.02502179,
    "tp_price": 0.023078349999999997,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "sl_hit",
+   "close_price": 0.02502179,
+   "pnl_pct": -3.0000000000000004,
+   "closed_at": "2026-12-06T03:28:07.199663+00:00",
    "sl_pct": 3.0,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -18.0,
+   "hold_hours": 9.88
   },
   {
    "id": 6819,
@@ -2865,14 +2915,15 @@
    "entry_price": 0.026721,
    "sl_price": 0.02759576,
    "tp_price": 0.02538495,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "sl_hit",
+   "close_price": 0.02759576,
+   "pnl_pct": -3.273679877250098,
+   "closed_at": "2026-12-06T03:28:04.613535+00:00",
    "sl_pct": 3.27,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -19.64,
+   "hold_hours": 9.93
   },
   {
    "id": 6809,
