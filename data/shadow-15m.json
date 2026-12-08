@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:37:42.068549+00:00",
+ "generated_at": "2026-12-08T15:52:41.797749+00:00",
  "source_log": "/opt/fleet/hl-behavior/shadow15m/paper_trades_15m.db",
  "bot": {
   "id": "shadow-15m",
@@ -9,8 +9,8 @@
   "branch": "jl/shadow15m",
   "status": "promoted"
  },
- "bot_last_event": "2026-12-08T15:28:16.383007+00:00",
- "reconciled_count": 0,
+ "bot_last_event": "2026-12-08T15:47:57.775450+00:00",
+ "reconciled_count": 1,
  "config": {
   "portfolio_start_usd": 4000.0,
   "notional_per_trade_usd": 600.0,
@@ -28,10 +28,10 @@
   "taken": 1041,
   "no_capacity": 1731,
   "skip": 4327,
-  "open_positions": 4,
-  "closed_taken": 1037,
-  "wins": 446,
-  "losses": 398,
+  "open_positions": 2,
+  "closed_taken": 1039,
+  "wins": 447,
+  "losses": 399,
   "timeouts": 193,
   "wr": 52.8,
   "avg_pnl_pct": 0.7,
@@ -43,17 +43,17 @@
    "value_usd": 8381.82,
    "return_pct": 109.55,
    "realized_usd": 4381.82,
-   "open_slots": 4,
+   "open_slots": 2,
    "max_slots": 4,
-   "deployed_usd": 2400.0
+   "deployed_usd": 1200.0
   },
   "ghost": {
-   "closed": 6042,
+   "closed": 6046,
    "wins": 2483,
    "losses": 2567,
    "wr": 49.2,
    "avg_pnl_pct": 0.55,
-   "would_be_usd": 19849.94
+   "would_be_usd": 19832.19
   },
   "no_capacity_stats": {
    "count": 1731,
@@ -66,19 +66,19 @@
   },
   "skip_stats": {
    "count": 4327,
-   "closed": 4315,
+   "closed": 4319,
    "wins": 1775,
    "losses": 1866,
    "wr": 48.8,
    "avg_pnl_pct": 0.54,
-   "would_be_usd": 14066.79
+   "would_be_usd": 14049.04
   },
   "fees": {
    "pct_roundtrip": 0.1,
    "net_avg_pnl_pct": 0.6,
-   "net_realized_usd": 3759.62,
-   "net_value_usd": 7759.62,
-   "net_return_pct": 93.99
+   "net_realized_usd": 3758.42,
+   "net_value_usd": 7758.42,
+   "net_return_pct": 93.96
   },
   "wick": {
    "n": 0,
@@ -292,10 +292,20 @@
   },
   "excluded_count": 0,
   "by_regime": {
+   "neutral": {
+    "taken": {
+     "n": 662,
+     "avg": 0.56
+    },
+    "ghost": {
+     "n": 2957,
+     "avg": 0.61
+    }
+   },
    "weak_bull": {
     "taken": {
-     "n": 81,
-     "avg": 1.37
+     "n": 82,
+     "avg": 1.41
     },
     "ghost": {
      "n": 621,
@@ -308,7 +318,7 @@
      "avg": 0.36
     },
     "ghost": {
-     "n": 994,
+     "n": 998,
      "avg": 0.07
     }
    },
@@ -331,19 +341,9 @@
      "n": 644,
      "avg": 1.19
     }
-   },
-   "neutral": {
-    "taken": {
-     "n": 661,
-     "avg": 0.57
-    },
-    "ghost": {
-     "n": 2957,
-     "avg": 0.61
-    }
    }
   },
-  "last_event_ts": "2026-12-08T15:28:16.383007+00:00"
+  "last_event_ts": "2026-12-08T15:54:59.999000+00:00"
  },
  "trades": [
   {
@@ -385,14 +385,16 @@
    "entry_price": 0.001874,
    "sl_price": 0.0019677,
    "tp_price": 0.0017802999999999999,
-   "status": "open",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "sl_hit",
+   "close_price": 0.0019677,
+   "pnl_pct": -5.0,
+   "closed_at": "2026-12-08T15:54:59.999000+00:00",
    "sl_pct": 5.0,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -30.0,
+   "hold_hours": 0.86,
+   "reconciled": true
   },
   {
    "id": 7097,
@@ -532,14 +534,15 @@
    "entry_price": 0.002463,
    "sl_price": 0.00255234,
    "tp_price": 0.0023398499999999997,
-   "status": "open",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "tp_hit",
+   "close_price": 0.0023398499999999997,
+   "pnl_pct": 5.000000000000011,
+   "closed_at": "2026-12-08T15:43:18.772410+00:00",
    "sl_pct": 3.63,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": 30.0,
+   "hold_hours": 3.92
   },
   {
    "id": 7091,
@@ -1595,14 +1598,15 @@
    "entry_price": 0.008798,
    "sl_price": 0.00912786,
    "tp_price": 0.0083581,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "timeout",
+   "close_price": 0.0089,
+   "pnl_pct": -1.1593543987269794,
+   "closed_at": "2026-12-08T15:47:57.775450+00:00",
    "sl_pct": 3.75,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -6.96,
+   "hold_hours": 24.0
   },
   {
    "id": 7048,
@@ -1619,14 +1623,15 @@
    "entry_price": 0.016363,
    "sl_price": 0.017102120000000002,
    "tp_price": 0.015544849999999999,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "timeout",
+   "close_price": 0.01659,
+   "pnl_pct": -1.3872761718511368,
+   "closed_at": "2026-12-08T15:47:57.503513+00:00",
    "sl_pct": 4.52,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -8.32,
+   "hold_hours": 24.0
   },
   {
    "id": 7047,
@@ -1643,14 +1648,15 @@
    "entry_price": 0.76136,
    "sl_price": 0.7910091,
    "tp_price": 0.723292,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "timeout",
+   "close_price": 0.745,
+   "pnl_pct": 2.1487863822633235,
+   "closed_at": "2026-12-08T15:47:57.227946+00:00",
    "sl_pct": 3.89,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": 12.89,
+   "hold_hours": 24.01
   },
   {
    "id": 7046,
@@ -1692,14 +1698,15 @@
    "entry_price": 0.0742,
    "sl_price": 0.077044,
    "tp_price": 0.07049,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "timeout",
+   "close_price": 0.0761,
+   "pnl_pct": -2.5606469002695404,
+   "closed_at": "2026-12-08T15:47:56.929007+00:00",
    "sl_pct": 3.83,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -15.36,
+   "hold_hours": 24.03
   },
   {
    "id": 7044,
