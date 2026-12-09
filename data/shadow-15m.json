@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T02:52:42.251474+00:00",
+ "generated_at": "2026-12-09T03:07:42.222936+00:00",
  "source_log": "/opt/fleet/hl-behavior/shadow15m/paper_trades_15m.db",
  "bot": {
   "id": "shadow-15m",
@@ -9,7 +9,7 @@
   "branch": "jl/shadow15m",
   "status": "promoted"
  },
- "bot_last_event": "2026-12-09T02:48:08.417282+00:00",
+ "bot_last_event": "2026-12-09T03:03:23.508810+00:00",
  "reconciled_count": 0,
  "config": {
   "portfolio_start_usd": 4000.0,
@@ -24,11 +24,11 @@
   "direction": "short"
  },
  "summary": {
-  "total": 7113,
-  "taken": 1045,
+  "total": 7115,
+  "taken": 1046,
   "no_capacity": 1731,
-  "skip": 4337,
-  "open_positions": 3,
+  "skip": 4338,
+  "open_positions": 4,
   "closed_taken": 1042,
   "wins": 448,
   "losses": 401,
@@ -43,17 +43,17 @@
    "value_usd": 8356.8,
    "return_pct": 108.92,
    "realized_usd": 4356.8,
-   "open_slots": 3,
+   "open_slots": 4,
    "max_slots": 4,
-   "deployed_usd": 1800.0
+   "deployed_usd": 2400.0
   },
   "ghost": {
-   "closed": 6059,
-   "wins": 2489,
+   "closed": 6060,
+   "wins": 2490,
    "losses": 2571,
    "wr": 49.2,
    "avg_pnl_pct": 0.55,
-   "would_be_usd": 19974.48
+   "would_be_usd": 20004.48
   },
   "no_capacity_stats": {
    "count": 1731,
@@ -65,13 +65,13 @@
    "would_be_usd": 5772.67
   },
   "skip_stats": {
-   "count": 4337,
-   "closed": 4330,
-   "wins": 1781,
+   "count": 4338,
+   "closed": 4331,
+   "wins": 1782,
    "losses": 1869,
    "wr": 48.8,
    "avg_pnl_pct": 0.55,
-   "would_be_usd": 14201.82
+   "would_be_usd": 14231.82
   },
   "fees": {
    "pct_roundtrip": 0.1,
@@ -148,6 +148,7 @@
    "low_volume(0.29x)": 27,
    "low_volume(1.02x)": 27,
    "low_volume(0.15x)": 27,
+   "low_volume(0.25x)": 26,
    "low_volume(1.08x)": 26,
    "low_volume(1.01x)": 26,
    "low_volume(0.57x)": 26,
@@ -160,7 +161,6 @@
    "low_volume(0.78x)": 25,
    "low_volume(0.36x)": 25,
    "low_volume(1.20x)": 25,
-   "low_volume(0.25x)": 25,
    "low_volume(0.54x)": 24,
    "low_volume(1.10x)": 24,
    "low_volume(1.59x)": 24,
@@ -308,7 +308,7 @@
      "avg": 1.41
     },
     "ghost": {
-     "n": 627,
+     "n": 628,
      "avg": 1.19
     }
    },
@@ -343,9 +343,57 @@
     }
    }
   },
-  "last_event_ts": "2026-12-09T02:48:08.417282+00:00"
+  "last_event_ts": "2026-12-09T03:03:23.508810+00:00"
  },
  "trades": [
+  {
+   "id": 7115,
+   "coin": "PONS",
+   "detected_at": "2026-12-09T03:03:23.508810+00:00",
+   "pump_pct": 5.84,
+   "rel_vol": 6.994303085455433,
+   "btc_regime": "weak_bear",
+   "funding_annual": null,
+   "skipped": 0,
+   "skip_reason": null,
+   "category": "taken",
+   "is_ghost": false,
+   "entry_price": 0.11013,
+   "sl_price": 0.1156365,
+   "tp_price": 0.1046235,
+   "status": "open",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 5.0,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
+  {
+   "id": 7114,
+   "coin": "XTEN",
+   "detected_at": "2026-12-09T03:03:23.500504+00:00",
+   "pump_pct": 5.73,
+   "rel_vol": 0.2511635982002536,
+   "btc_regime": "weak_bear",
+   "funding_annual": null,
+   "skipped": 1,
+   "skip_reason": "low_volume(0.25x)",
+   "category": "skip",
+   "is_ghost": true,
+   "entry_price": 0.13641,
+   "sl_price": 0.1405023,
+   "tp_price": 0.1295895,
+   "status": "skipped",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 3.0,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
   {
    "id": 7113,
    "coin": "LINEA",
@@ -904,14 +952,15 @@
    "entry_price": 92.361,
    "sl_price": 95.35946,
    "tp_price": 87.74295,
-   "status": "skipped",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "tp_hit",
+   "close_price": 87.74295,
+   "pnl_pct": 5.0000000000000115,
+   "closed_at": "2026-12-09T02:58:16.131291+00:00",
    "sl_pct": 3.25,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": 30.0,
+   "hold_hours": 15.46
   },
   {
    "id": 7090,
