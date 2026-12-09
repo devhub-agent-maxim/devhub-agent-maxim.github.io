@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:52:41.784675+00:00",
+ "generated_at": "2026-12-09T06:07:41.730343+00:00",
  "source_log": "/opt/fleet/hl-behavior/shadow15m/paper_trades_15m.db",
  "bot": {
   "id": "shadow-15m",
@@ -9,8 +9,8 @@
   "branch": "jl/shadow15m",
   "status": "promoted"
  },
- "bot_last_event": "2026-12-09T05:28:08.884996+00:00",
- "reconciled_count": 0,
+ "bot_last_event": "2026-12-09T06:01:35.111362+00:00",
+ "reconciled_count": 1,
  "config": {
   "portfolio_start_usd": 4000.0,
   "notional_per_trade_usd": 600.0,
@@ -24,28 +24,28 @@
   "direction": "short"
  },
  "summary": {
-  "total": 7116,
+  "total": 7117,
   "taken": 1046,
   "no_capacity": 1731,
-  "skip": 4339,
-  "open_positions": 3,
-  "closed_taken": 1043,
+  "skip": 4340,
+  "open_positions": 2,
+  "closed_taken": 1044,
   "wins": 448,
-  "losses": 402,
+  "losses": 403,
   "timeouts": 193,
-  "wr": 52.7,
+  "wr": 52.6,
   "avg_pnl_pct": 0.69,
-  "cum_pnl_pct": 721.13,
+  "cum_pnl_pct": 716.13,
   "best_pnl_pct": 5.0,
   "worst_pnl_pct": -5.0,
   "portfolio": {
    "start_usd": 4000.0,
-   "value_usd": 8326.8,
-   "return_pct": 108.17,
-   "realized_usd": 4326.8,
-   "open_slots": 3,
+   "value_usd": 8296.8,
+   "return_pct": 107.42,
+   "realized_usd": 4296.8,
+   "open_slots": 2,
    "max_slots": 4,
-   "deployed_usd": 1800.0
+   "deployed_usd": 1200.0
   },
   "ghost": {
    "closed": 6064,
@@ -65,7 +65,7 @@
    "would_be_usd": 5772.67
   },
   "skip_stats": {
-   "count": 4339,
+   "count": 4340,
    "closed": 4335,
    "wins": 1784,
    "losses": 1871,
@@ -76,9 +76,9 @@
   "fees": {
    "pct_roundtrip": 0.1,
    "net_avg_pnl_pct": 0.59,
-   "net_realized_usd": 3701.0,
-   "net_value_usd": 7701.0,
-   "net_return_pct": 92.52
+   "net_realized_usd": 3670.4,
+   "net_value_usd": 7670.4,
+   "net_return_pct": 91.76
   },
   "wick": {
    "n": 0,
@@ -161,6 +161,7 @@
    "low_volume(0.78x)": 25,
    "low_volume(0.36x)": 25,
    "low_volume(1.20x)": 25,
+   "low_volume(0.70x)": 24,
    "low_volume(0.54x)": 24,
    "low_volume(1.10x)": 24,
    "low_volume(1.59x)": 24,
@@ -171,7 +172,6 @@
    "low_volume(0.19x)": 23,
    "low_volume(1.41x)": 23,
    "low_volume(1.62x)": 23,
-   "low_volume(0.70x)": 23,
    "low_volume(0.95x)": 23,
    "low_volume(0.84x)": 23,
    "low_volume(1.04x)": 23,
@@ -292,6 +292,16 @@
   },
   "excluded_count": 0,
   "by_regime": {
+   "weak_bear": {
+    "taken": {
+     "n": 162,
+     "avg": 0.81
+    },
+    "ghost": {
+     "n": 827,
+     "avg": -0.08
+    }
+   },
    "neutral": {
     "taken": {
      "n": 666,
@@ -322,16 +332,6 @@
      "avg": 0.07
     }
    },
-   "weak_bear": {
-    "taken": {
-     "n": 161,
-     "avg": 0.84
-    },
-    "ghost": {
-     "n": 827,
-     "avg": -0.08
-    }
-   },
    "deep_bear": {
     "taken": {
      "n": 42,
@@ -343,9 +343,33 @@
     }
    }
   },
-  "last_event_ts": "2026-12-09T05:28:08.884996+00:00"
+  "last_event_ts": "2026-12-09T06:09:59.999000+00:00"
  },
  "trades": [
+  {
+   "id": 7117,
+   "coin": "STRK",
+   "detected_at": "2026-12-09T06:01:35.111362+00:00",
+   "pump_pct": 6.54,
+   "rel_vol": 0.6987464805707783,
+   "btc_regime": "neutral",
+   "funding_annual": null,
+   "skipped": 1,
+   "skip_reason": "low_volume(0.70x)",
+   "category": "skip",
+   "is_ghost": true,
+   "entry_price": 0.04711,
+   "sl_price": 0.049347300000000004,
+   "tp_price": 0.044754499999999996,
+   "status": "skipped",
+   "outcome": null,
+   "close_price": null,
+   "pnl_pct": null,
+   "closed_at": null,
+   "sl_pct": 4.75,
+   "tp_pct": -5.0,
+   "pnl_usd": null
+  },
   {
    "id": 7116,
    "coin": "ZETA",
@@ -386,14 +410,16 @@
    "entry_price": 0.11013,
    "sl_price": 0.1156365,
    "tp_price": 0.1046235,
-   "status": "open",
-   "outcome": null,
-   "close_price": null,
-   "pnl_pct": null,
-   "closed_at": null,
+   "status": "closed",
+   "outcome": "sl_hit",
+   "close_price": 0.1156365,
+   "pnl_pct": -5.0,
+   "closed_at": "2026-12-09T06:09:59.999000+00:00",
    "sl_pct": 5.0,
    "tp_pct": -5.0,
-   "pnl_usd": null
+   "pnl_usd": -30.0,
+   "hold_hours": 3.11,
+   "reconciled": true
   },
   {
    "id": 7114,
