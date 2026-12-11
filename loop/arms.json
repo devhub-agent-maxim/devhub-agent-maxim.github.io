@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-09-18T04:12:28Z",
+  "updated_at": "2026-12-11T12:13:13Z",
   "arms": [
     {
       "id": "control",
@@ -436,13 +436,32 @@
       "hypothesis": "Raising the pump trigger from 5% to 12% improves EV per trade, because the reward scales with the dislocation while the stop does not.",
       "created_by": "deterministic",
       "created_at": "2026-09-18T04:11:07Z",
-      "status": "running",
+      "status": "retired",
       "tier": "confirm",
       "generation": 0,
       "notes": [],
-      "status_at": "2026-09-18T04:12:28Z",
+      "status_at": "2026-12-11T12:13:13Z",
       "launched_at": "2026-09-18T04:11:07Z",
-      "screened_at": "2026-09-18T04:12:28Z"
+      "screened_at": "2026-09-18T04:12:28Z",
+      "verdict": "REFUTED",
+      "verdict_why": "reached the planned sample (n=600) without clearing the corrected bar: p=1.0000 vs 0.00455 (alpha 0.00455 over 11 lifetime tests). WR +0.00pp, EV net -0.030%/trade."
+    },
+    {
+      "id": "entry-3pct",
+      "params": {
+        "pump_pct": 3.0
+      },
+      "mechanism_class": "entry_trigger",
+      "mechanism": "Small pumps are far more common than large ones, and if the reversion tendency is a property of the move rather than of its size, the strategy is leaving most of its opportunities on the table for no reason.",
+      "hypothesis": "Lowering the pump trigger from 5% to 3% keeps EV per trade roughly intact while multiplying the number of trades, raising total edge.",
+      "created_by": "deterministic",
+      "created_at": "2026-12-11T12:13:13Z",
+      "status": "running",
+      "tier": "screen",
+      "generation": 0,
+      "notes": [],
+      "status_at": "2026-12-11T12:13:13Z",
+      "launched_at": "2026-12-11T12:13:13Z"
     }
   ]
 }
