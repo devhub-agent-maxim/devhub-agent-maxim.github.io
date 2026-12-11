@@ -1,8 +1,8 @@
 {
   "project": "hl_pump_short",
   "objective": "Maximise win-rate % and EV per trade for the HL pump-short family, net of fees and measured slippage, without increasing max drawdown.",
-  "generated_at": "2026-12-11T12:14:47Z",
-  "heartbeat": "2026-12-11T12:14:47Z",
+  "generated_at": "2026-12-11T12:16:35Z",
+  "heartbeat": "2026-12-11T12:16:35Z",
   "tick_seconds": 60,
   "agent": {
     "ok": false,
@@ -11,23 +11,25 @@
     "since": "2026-08-01T18:05:05Z"
   },
   "activity": {
-    "at": "2026-12-11T12:14:23Z",
+    "at": "2026-12-11T12:16:20Z",
     "did": [
-      "verdict entry-3pct: PASSED_SCREEN"
+      "verdict entry-3pct: REFUTED"
     ],
     "idle_because": [
       "no new detections since last tick",
       "outside the 02:00-09:00 agent window (local 20:00) \u2014 proposal and critique are paused; the deterministic core keeps running",
-      "7 slot(s) free, no vetted variant queued",
+      "8 slot(s) free, no vetted variant queued",
       "validation not owed \u2014 17 more holdout trades (~2d at current arrival)"
     ],
     "faults": [
+      "CHECK FAILED \u00b7 Variant arms are live in the arena: 0 running: NONE",
       "CHECK FAILED \u00b7 Every arm scored on identical events: arms missing events: {'tp-7pct': '5634/17709', 'entry-8pct': '9601/17709', 'sl-5pct': '5306/17709', 'vol-4x': '8144/17709', 'hold-48h': '7343/17709', 'vol-1x': '8144/17709'} \u00b7 still open, excluded from every comparison: {'control': 9, 'entry-3pct': 9, 'entry-8pct': 9, 'hold-12h': 7, 'hold-48h': 3, 'hold-6h': 5, 'placebo': 9, 'sl-5pct': 7, 'tp-7pct': 4, 'tp-8pct': 10, 'vol-1x': 45, 'vol-4x': 24}"
     ],
     "checks": {
-      "passed": 13,
+      "passed": 12,
       "total": 14,
       "critical_failures": [
+        "arms_running",
         "paired_population"
       ]
     }
@@ -488,13 +490,15 @@
       "hypothesis": "Lowering the pump trigger from 5% to 3% keeps EV per trade roughly intact while multiplying the number of trades, raising total edge.",
       "created_by": "deterministic",
       "created_at": "2026-12-11T12:13:13Z",
-      "status": "running",
+      "status": "retired",
       "tier": "confirm",
       "generation": 0,
       "notes": [],
-      "status_at": "2026-12-11T12:14:43Z",
+      "status_at": "2026-12-11T12:16:32Z",
       "launched_at": "2026-12-11T12:13:13Z",
-      "screened_at": "2026-12-11T12:14:43Z"
+      "screened_at": "2026-12-11T12:14:43Z",
+      "verdict": "REFUTED",
+      "verdict_why": "reached the planned sample (n=4021) without clearing the corrected bar: p=1.0000 vs 0.00417 (alpha 0.00417 over 12 lifetime tests). WR +0.00pp, EV net +0.000%/trade."
     }
   ],
   "budget": {
@@ -657,43 +661,6 @@
       "verdict": null,
       "why": null,
       "created_by": "seed"
-    },
-    {
-      "arm": "entry-3pct",
-      "status": "running",
-      "tier": "confirm",
-      "mechanism_class": "entry_trigger",
-      "hypothesis": "Lowering the pump trigger from 5% to 3% keeps EV per trade roughly intact while multiplying the number of trades, raising total edge.",
-      "mechanism": "Small pumps are far more common than large ones, and if the reversion tendency is a property of the move rather than of its size, the strategy is leaving most of its opportunities on the table for no reason.",
-      "changed": {
-        "pump_pct": 3.0
-      },
-      "n": 4021,
-      "need": 600,
-      "target": {
-        "planned": 600,
-        "required": null,
-        "effect_pp": 0.0,
-        "discordant_rate": 0.0,
-        "screen_n": 5558,
-        "reachable": null,
-        "underpowered": false,
-        "sized": false,
-        "why": "no measured screen effect yet (5558 shared trades) \u2014 using the configured planned n=600 until there is one"
-      },
-      "wr": 50.50982342700821,
-      "ev": 0.0899,
-      "declined": 8915,
-      "total_pnl": 361.3,
-      "wr_delta_pp": 0.0,
-      "p": 1.0,
-      "screen_n": 5558,
-      "screen_wr": 50.34184958618207,
-      "screen_ev": 0.0745,
-      "screen_wr_delta_pp": 0.0,
-      "verdict": null,
-      "why": null,
-      "created_by": "deterministic"
     },
     {
       "arm": "placebo",
@@ -966,6 +933,43 @@
       "screen_wr_delta_pp": 0.0,
       "verdict": "REFUTED",
       "why": "reached the planned sample (n=600) without clearing the corrected bar: p=1.0000 vs 0.00455 (alpha 0.00455 over 11 lifetime tests). WR +0.00pp, EV net -0.030%/trade.",
+      "created_by": "deterministic"
+    },
+    {
+      "arm": "entry-3pct",
+      "status": "retired",
+      "tier": "confirm",
+      "mechanism_class": "entry_trigger",
+      "hypothesis": "Lowering the pump trigger from 5% to 3% keeps EV per trade roughly intact while multiplying the number of trades, raising total edge.",
+      "mechanism": "Small pumps are far more common than large ones, and if the reversion tendency is a property of the move rather than of its size, the strategy is leaving most of its opportunities on the table for no reason.",
+      "changed": {
+        "pump_pct": 3.0
+      },
+      "n": 4021,
+      "need": 600,
+      "target": {
+        "planned": 600,
+        "required": null,
+        "effect_pp": 0.0,
+        "discordant_rate": 0.0,
+        "screen_n": 5558,
+        "reachable": null,
+        "underpowered": false,
+        "sized": false,
+        "why": "no measured screen effect yet (5558 shared trades) \u2014 using the configured planned n=600 until there is one"
+      },
+      "wr": 50.50982342700821,
+      "ev": 0.0899,
+      "declined": 8915,
+      "total_pnl": 361.3,
+      "wr_delta_pp": 0.0,
+      "p": 1.0,
+      "screen_n": 5558,
+      "screen_wr": 50.34184958618207,
+      "screen_ev": 0.0745,
+      "screen_wr_delta_pp": 0.0,
+      "verdict": "REFUTED",
+      "why": "reached the planned sample (n=4021) without clearing the corrected bar: p=1.0000 vs 0.00417 (alpha 0.00417 over 12 lifetime tests). WR +0.00pp, EV net +0.000%/trade.",
       "created_by": "deterministic"
     },
     {
@@ -1290,10 +1294,11 @@
     }
   ],
   "checks": {
-    "at": "2026-12-11T12:14:47Z",
-    "passed": 13,
+    "at": "2026-12-11T12:16:35Z",
+    "passed": 12,
     "total": 14,
     "critical_failures": [
+      "arms_running",
       "paired_population"
     ],
     "checks": [
@@ -1301,14 +1306,14 @@
         "key": "data_fresh",
         "title": "Market data is arriving",
         "ok": true,
-        "detail": "820256 candles, 179 coins, 195.8d span; last sync 2026-12-11T12:13:00Z (0.0h ago)",
+        "detail": "820256 candles, 179 coins, 195.8d span; last sync 2026-12-11T12:13:00Z (0.1h ago)",
         "critical": true
       },
       {
         "key": "arms_running",
         "title": "Variant arms are live in the arena",
-        "ok": true,
-        "detail": "1 running: entry-3pct",
+        "ok": false,
+        "detail": "0 running: NONE",
         "critical": true
       },
       {
@@ -1364,7 +1369,7 @@
         "key": "graveyard_enforced",
         "title": "Dead ideas are refused automatically",
         "ok": true,
-        "detail": "277 refutations loaded; probe naming 'peak-close' was refused by G-01",
+        "detail": "278 refutations loaded; probe naming 'peak-close' was refused by G-01",
         "critical": true
       },
       {
@@ -1378,7 +1383,7 @@
         "key": "dashboard_fresh",
         "title": "Dashboard heartbeat is current",
         "ok": true,
-        "detail": "status.json written 80s ago",
+        "detail": "status.json written 97s ago",
         "critical": false
       },
       {
